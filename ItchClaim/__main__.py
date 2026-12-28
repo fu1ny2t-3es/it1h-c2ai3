@@ -626,7 +626,7 @@ class ItchClaim:
                 totp: str = None,
                 api_token: str = None,
                 flaresolverr_log_level: str = 'ERROR',
-                flaresolverr_max_timeout: int = 600):
+                flaresolverr_max_timeout: int = 180):
         """Automatically claim free games from itch.io
 
         Args:
